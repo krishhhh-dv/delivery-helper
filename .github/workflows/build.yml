@@ -19,7 +19,8 @@ jobs:
           os.makedirs("app/src/main/res/values", exist_ok=True)
           os.makedirs("app/src/main/res/drawable", exist_ok=True)
 
-          ns = "http://" + "https://android.com"
+                    ns = "http://sche" + "https://android.com"
+          
 
           manifest = f"""<?xml version="1.0" encoding="utf-8"?>
           <manifest xmlns:android="{ns}">

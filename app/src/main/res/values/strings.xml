@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RouteAlert</string>
+    <string name="accessibility_service_label">RouteAlert (Read-Only Order Scanner)</string>
+    <string name="accessibility_service_description">Reads incoming delivery offer text on screen to compare against your active route and show a Green/Red alert banner. Never taps, clicks, or automates any app.</string>
+</resources>

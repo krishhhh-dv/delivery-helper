@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://android.com">
 
-
     <!-- Required for floating green/red route alert banner -->
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
     <!-- Used only by Android's built-in Geocoder to turn area names into map coordinates -->
